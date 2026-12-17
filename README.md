@@ -46,7 +46,7 @@ The website takes the recipient through a series of animations, messages and sur
 ## 🎬 How The Surprise Works
 
 ```text
-👋 Hey [Name] ❤️
+👋 Hey [Nowahin] ❤️
         ↓
 💌 Open Your Surprise
         ↓
@@ -90,7 +90,7 @@ script.js
 Find:
 
 ```js
-const RECIPIENT_NAME = "__________";
+const RECIPIENT_NAME = "_Nowshin_________";
 ```
 
 Change it to the person's name. For example:
@@ -113,7 +113,8 @@ with your own photo. Keep the filename exactly `recipient.jpg`.
 
 ### 3️⃣ 🎵 Change The Music
 
-Replace:
+Replace:<img width="720" height="651" alt="1000145477" src="https://github.com/user-attachments/assets/5ba90b53-5142-48f7-b692-738526157241" />
+
 
 music.mp3
 
